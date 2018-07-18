@@ -6,7 +6,7 @@ A simple break down of it's usage, for dummies - such as myself.
 Conversion - Percentage to pixels:
 -------------
 
-75 % = 75 / 5 * 60 = 900 , 900px - 20px gutter (i.e 10px on each side) = 880px
+75 % = 75 / 5 * 60 = 900 , 900px - 20px gutter (i.e 10px on each side) = 880px  
 45% = 45% / 5 * 60 = 540 , 540px - 20px gutter (i.e 10px on each side) = 520px
 
 
