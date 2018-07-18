@@ -17,5 +17,5 @@ Additions are made in 60px (i.e 40px + 20px (10px on each side))
 
 Examples include 75% (880px), 45% (520px), 35% (400px)
 
-280px = 280 + 20px (gutter)  / 60 * 5 = 25%
+280px = 280 + 20px (gutter)  / 60 * 5 = 25%  
 700px = 700 + 20px (gutter)  / 60 * 5 = 60%
