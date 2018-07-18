@@ -1,1 +1,2 @@
-[PSD-GRID For Nathan Smith's UnSEMANTIC](https://github.com/nathansmith/unsemantic/wiki/psd-grid-for-unsemantic)
+* [PSD-GRID For Nathan Smith's UnSEMANTIC](https://github.com/nathansmith/unsemantic/wiki/psd-grid-for-unsemantic)
+* [4 breakpoints (mobile, tablet, laptop, desktop)](https://github.com/nathansmith/unsemantic/wiki/4-breakpoints-(mobile,-tablet,-laptop,-desktop))
